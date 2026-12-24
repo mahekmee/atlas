@@ -47,3 +47,4 @@ Thumbs.db
 .next/
 *.log
 *.tsbuildinfo
+.vercel
