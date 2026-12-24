@@ -3,7 +3,8 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  base: "/atlas/",
+  // Root-relative by default (Vercel); GitHub Pages workflow sets VITE_BASE=/atlas/
+  base: process.env.VITE_BASE ?? "/",
   plugins: [react(), tailwindcss()],
   server: {
     host: "0.0.0.0",
